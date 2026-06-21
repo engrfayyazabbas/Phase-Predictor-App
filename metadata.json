@@ -1,0 +1,6 @@
+{
+  "name": "Phase Predictor",
+  "description": "An interactive materials science tool to predict likely crystal structures, phase transitions, and governing metallurgical rules for binary alloy systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
